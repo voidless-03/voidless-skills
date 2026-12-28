@@ -1,0 +1,58 @@
+{
+  "$schema": "https://skills.sh/schema/skills.json",
+  "name": "voidless-skills",
+  "version": "1.0.0",
+  "description": "Multi-client Agent Skills for Voidless MCP: project style locking, pixel sprites, 8-way rotations, animations, 21 free Monarch tools, 3D rigging, game audio, and Godot 4 export.",
+  "license": "Apache-2.0",
+  "homepage": "https://voidless.dev/mcp",
+  "mcp": {
+    "url": "https://mcp.voidless.dev/mcp",
+    "freeUrl": "https://mcp.voidless.dev/free",
+    "package": "voidless-mcp"
+  },
+  "clients": [".claude/skills", ".codex/skills", ".cursor/skills", ".agents/skills"],
+  "skills": [
+    {
+      "name": "voidless-project-style-lock",
+      "path": "skills/voidless-project-style-lock",
+      "profile": "core",
+      "description": "Organize game assets into projects and lock visual style (all, linework, or palette) across every generation."
+    },
+    {
+      "name": "voidless-pixel-sprites",
+      "path": "skills/voidless-pixel-sprites",
+      "profile": "pixel",
+      "description": "Generate pixel-art characters, props, 8-way rotations, clean-ups, and looping animation sets."
+    },
+    {
+      "name": "voidless-monarch-free",
+      "path": "skills/voidless-monarch-free",
+      "profile": "all",
+      "description": "Use 21 free zero-credit Monarch procedural and pixel utility tools on mcp.voidless.dev/free."
+    },
+    {
+      "name": "voidless-godot-pipeline",
+      "path": "skills/voidless-godot-pipeline",
+      "profile": "godot",
+      "description": "Export normalized Godot 4 SpriteFrames (.tres), world scale metadata, and rigged GLB characters."
+    },
+    {
+      "name": "voidless-3d-characters",
+      "path": "skills/voidless-3d-characters",
+      "profile": "3d",
+      "description": "Generate front T-pose 3D models, run free auto-rigging, animate clips, and bake multi-angle 2D sprite sheets."
+    },
+    {
+      "name": "voidless-game-audio",
+      "path": "skills/voidless-game-audio",
+      "profile": "audio",
+      "description": "Create game SFX and looping music via hosted generation or zero-credit procedural audio tools."
+    },
+    {
+      "name": "voidless-mcp-setup",
+      "path": "skills/voidless-mcp-setup",
+      "profile": "core",
+      "description": "Configure Voidless MCP with slim tool profiles across Claude Code, Cursor, Codex, Windsurf, ChatGPT, and stdio."
+    }
+  ]
+}

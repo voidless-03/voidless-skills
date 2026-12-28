@@ -1,0 +1,18 @@
+{
+  "name": "voidless-skills",
+  "owner": {
+    "name": "Voidless",
+    "email": "contact@voidless.dev",
+    "url": "https://voidless.dev"
+  },
+  "description": "Official Apache-2.0 Agent Skills pack for Voidless MCP game asset workflows.",
+  "plugins": [
+    {
+      "name": "voidless-skills",
+      "source": "./",
+      "skills": "./skills",
+      "description": "Seven focused skills for style-locked 2D sprites, free Monarch tools, 3D auto-rigging, audio, and Godot 4 pipelines.",
+      "license": "Apache-2.0"
+    }
+  ]
+}

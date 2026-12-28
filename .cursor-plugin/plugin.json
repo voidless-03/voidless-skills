@@ -1,0 +1,9 @@
+{
+  "name": "voidless-skills",
+  "version": "1.0.0",
+  "description": "Agent Skills for Voidless MCP: Project Style Lock, pixel sprites, 21 free Monarch tools, 3D rigging, game audio, and Godot 4 export.",
+  "license": "Apache-2.0",
+  "homepage": "https://voidless.dev/mcp",
+  "skills": "./skills",
+  "mcp": "./.mcp.json"
+}
